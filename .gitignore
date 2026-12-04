@@ -1,0 +1,10 @@
+/node_modules
+/logs
+/dist
+/package
+*.zip
+*.tgz
+!/vendor/types-eme-*.tgz
+.DS_Store
+.idea
+/manifest.json

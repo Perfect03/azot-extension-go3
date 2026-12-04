@@ -1,0 +1,52 @@
+{
+  "name": "go3",
+  "version": "1.0.0",
+  "description": "This extension for Azot lets you to download content from the Go3 [.ee, .lv & .lt] streaming services.",
+  "keywords": [
+    "streaming-services"
+  ],
+  "homepage": "https://go3.tv",
+  "author": {
+    "name": "Perfect03",
+    "email": "gleb.work@proton.me"
+  },
+  "license": "MIT",
+  "files": [
+    "dist",
+    "icon.*",
+    "manifest.json"
+  ],
+  "main": "dist/go3.cjs",
+  "scripts": {
+    "dev": "azot dev",
+    "build": "azot build",
+    "test": "vitest run",
+    "manifest": "azot manifest --input go3.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint . --deny-warnings",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
+  },
+  "devDependencies": {
+    "@types/eme": "file:vendor/types-eme-0.2.2.tgz",
+    "@types/node": "^25.5.0",
+    "azot": "^5.0.0-beta.1",
+    "oxfmt": "^0.66.0",
+    "oxlint": "^1.81.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.0"
+  },
+  "peerDependencies": {
+    "eme": "^0.2.2"
+  },
+  "peerDependenciesMeta": {
+    "eme": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "azot": ">=5.0.0-alpha.96",
+    "node": ">=24.22.1"
+  }
+}

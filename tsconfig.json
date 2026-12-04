@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "rootDir": "./",
+    "outDir": "dist",
+    "declaration": true,
+    "lib": ["ESNext"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "sourceMap": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "types": ["node"],
+    "skipLibCheck": true
+  },
+  "include": ["./go3.ts", "lib/**/*", "test/**/*", "vitest.config.mts"],
+  "exclude": ["node_modules"]
+}
