@@ -37,6 +37,7 @@ const titleOf = (meta: { title?: string | null; originalTitle?: string | null })
 
 export default defineExtension({
   title: 'Go3',
+  icon: 'https://play.google.com/store/apps/details?id=lv.go3.android.v9.box&hl=en_GB',
   go3: defineProvider<EntryData>()({
     shortName: 'GO3',
     matches: ['https://*.go3.ee/*', 'https://*.go3.lt/*', 'https://*.go3.lv/*'],
