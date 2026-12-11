@@ -1,6 +1,6 @@
 {
   "name": "go3",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "This extension for Azot lets you to download content from the Go3 [.ee, .lv & .lt] streaming services.",
   "keywords": [
     "streaming-services"
